@@ -1,0 +1,110 @@
+{
+ "not": "Son 12 haftada önerilen filmler (en yeni hafta başta). Haftalık görev bu listedeki filmleri tekrar seçmez.",
+ "haftalar": [
+  {
+   "hafta": "2026-12-11",
+   "filmler": [
+    {
+     "tr": "K-Pop: İblis Avcıları",
+     "or": "KPop Demon Hunters",
+     "yil": 2025
+    },
+    {
+     "tr": "Hayatımın En Kötü Günü",
+     "or": "Bad Day",
+     "yil": 2026
+    },
+    {
+     "tr": "Şeytan Marka Giyer 2",
+     "or": "The Devil Wears Prada 2",
+     "yil": 2026
+    },
+    {
+     "tr": "Kayıp Şehir",
+     "or": "The Lost City",
+     "yil": 2022
+    },
+    {
+     "tr": "Aşk Taktikleri",
+     "or": "Aşk Taktikleri",
+     "yil": 2022
+    },
+    {
+     "tr": "Teklif",
+     "or": "The Proposal",
+     "yil": 2009
+    },
+    {
+     "tr": "Rock Kampı 3",
+     "or": "Camp Rock 3",
+     "yil": 2026
+    },
+    {
+     "tr": "The Christmas Chronicles",
+     "or": "The Christmas Chronicles",
+     "yil": 2018
+    },
+    {
+     "tr": "Minyonlar",
+     "or": "Minions",
+     "yil": 2015
+    },
+    {
+     "tr": "Çılgın Cuma",
+     "or": "Freaky Friday",
+     "yil": 2003
+    },
+    {
+     "tr": "Evde Tek Başına",
+     "or": "Home Alone",
+     "yil": 1990
+    },
+    {
+     "tr": "Acemi Prenses",
+     "or": "The Princess Diaries",
+     "yil": 2001
+    },
+    {
+     "tr": "Kırmızı",
+     "or": "Turning Red",
+     "yil": 2022
+    },
+    {
+     "tr": "Ahtapot Öğretmenim",
+     "or": "My Octopus Teacher",
+     "yil": 2020
+    },
+    {
+     "tr": "Ters Yüz 2",
+     "or": "Inside Out 2",
+     "yil": 2024
+    },
+    {
+     "tr": "Walter Mitty'nin Gizli Yaşamı",
+     "or": "The Secret Life of Walter Mitty",
+     "yil": 2013
+    },
+    {
+     "tr": "Klaus",
+     "or": "Klaus",
+     "yil": 2019
+    },
+    {
+     "tr": "Gelin Takımı",
+     "or": "Gelin Takımı",
+     "yil": 2024
+    },
+    {
+     "tr": "Penguenler",
+     "or": "Penguins",
+     "yil": 2019
+    },
+    {
+     "tr": "Luka",
+     "or": "Luca",
+     "yil": 2021
+    }
+   ]
+  }
+ ]
+}
