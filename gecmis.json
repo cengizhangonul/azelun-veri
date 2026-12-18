@@ -2,6 +2,111 @@
  "not": "Son 12 haftada önerilen filmler (en yeni hafta başta). Haftalık görev bu listedeki filmleri tekrar seçmez.",
  "haftalar": [
   {
+   "hafta": "2026-12-18",
+   "filmler": [
+    {
+     "tr": "Ray Gunn",
+     "or": "Ray Gunn",
+     "yil": 2026
+    },
+    {
+     "tr": "Elf",
+     "or": "Elf",
+     "yil": 2003
+    },
+    {
+     "tr": "Tatil",
+     "or": "The Holiday",
+     "yil": 2006
+    },
+    {
+     "tr": "Aşk Taktikleri 2",
+     "or": "Aşk Taktikleri 2",
+     "yil": 2023
+    },
+    {
+     "tr": "Kung Fu Panda 3",
+     "or": "Kung Fu Panda 3",
+     "yil": 2016
+    },
+    {
+     "tr": "Kutup Ayısı",
+     "or": "Polar Bear",
+     "yil": 2022
+    },
+    {
+     "tr": "Bir Şans Daha",
+     "or": "Last Christmas",
+     "yil": 2019
+    },
+    {
+     "tr": "Sevimli Dadı",
+     "or": "Uptown Girls",
+     "yil": 2003
+    },
+    {
+     "tr": "Noelle",
+     "or": "Noelle",
+     "yil": 2019
+    },
+    {
+     "tr": "En Uzun Noel",
+     "or": "In a Holidaze",
+     "yil": 2026
+    },
+    {
+     "tr": "Hoplayanlar",
+     "or": "Hoppers",
+     "yil": 2026
+    },
+    {
+     "tr": "Taylor Swift | The Eras Tour | The Final Show",
+     "or": "Taylor Swift | The Eras Tour | The Final Show",
+     "yil": 2025
+    },
+    {
+     "tr": "Stajyer",
+     "or": "The Intern",
+     "yil": 2015
+    },
+    {
+     "tr": "Tatlı Bir Şeyler",
+     "or": "Give Me Some Sugah",
+     "yil": 2026
+    },
+    {
+     "tr": "Kutup Ekspresi",
+     "or": "The Polar Express",
+     "yil": 2004
+    },
+    {
+     "tr": "Babalar Savaşıyor 2",
+     "or": "Daddy's Home 2",
+     "yil": 2017
+    },
+    {
+     "tr": "Not Defteri",
+     "or": "The Notebook",
+     "yil": 2004
+    },
+    {
+     "tr": "Kar Korsanları",
+     "or": "Kar Korsanları",
+     "yil": 2015
+    },
+    {
+     "tr": "Sen Uyurken",
+     "or": "While You Were Sleeping",
+     "yil": 1995
+    },
+    {
+     "tr": "Son Macera",
+     "or": "Going in Style",
+     "yil": 2017
+    }
+   ]
+  },
+  {
    "hafta": "2026-12-11",
    "filmler": [
     {

@@ -1,5 +1,5 @@
 {
- "hafta": "2026-12-11",
+ "hafta": "2026-12-18",
  "sarkilar": [
   {
    "a": "Ele Güne Karşı Yapayalnız",
@@ -55,26 +55,6 @@
    ]
   },
   {
-   "a": "Sen Ağlama",
-   "s": "Sezen Aksu",
-   "y": 1984,
-   "l": "tr",
-   "m": [
-    3,
-    4
-   ]
-  },
-  {
-   "a": "Şarkı Söylemek Lazım",
-   "s": "Sezen Aksu",
-   "y": 2002,
-   "l": "tr",
-   "m": [
-    1,
-    4
-   ]
-  },
-  {
    "a": "Firuze",
    "s": "Sezen Aksu",
    "y": 1982,
@@ -95,34 +75,6 @@
    ]
   },
   {
-   "a": "Kuzu Kuzu",
-   "s": "Tarkan",
-   "y": 2001,
-   "l": "tr",
-   "m": [
-    0
-   ]
-  },
-  {
-   "a": "Yolla",
-   "s": "Tarkan",
-   "y": 2017,
-   "l": "tr",
-   "m": [
-    0,
-    1
-   ]
-  },
-  {
-   "a": "Hepsi Senin mi?",
-   "s": "Tarkan",
-   "y": 1994,
-   "l": "tr",
-   "m": [
-    1
-   ]
-  },
-  {
    "a": "Cevapsız Çınlama",
    "s": "Aleyna Tilki",
    "y": 2016,
@@ -130,15 +82,6 @@
    "m": [
     0,
     1
-   ]
-  },
-  {
-   "a": "Bangır Bangır",
-   "s": "Gülşen",
-   "y": 2015,
-   "l": "tr",
-   "m": [
-    0
    ]
   },
   {
@@ -150,15 +93,6 @@
     2,
     3,
     4
-   ]
-  },
-  {
-   "a": "Aya Benzer",
-   "s": "Mustafa Sandal",
-   "y": 1999,
-   "l": "tr",
-   "m": [
-    1
    ]
   },
   {
@@ -182,18 +116,90 @@
    ]
   },
   {
-   "a": "Deli",
-   "s": "Mor ve Ötesi",
-   "y": 2008,
+   "a": "Hayat Bayram Olsa",
+   "s": "Şenay",
+   "y": 1973,
    "l": "tr",
    "m": [
-    0
+    0,
+    1,
+    4
    ]
   },
   {
-   "a": "Süper Star",
-   "s": "Sibel Tüzün",
+   "a": "Bir Derdim Var",
+   "s": "mor ve ötesi",
+   "y": 2004,
+   "l": "tr",
+   "m": [
+    3,
+    4
+   ]
+  },
+  {
+   "a": "Kış Güneşi",
+   "s": "Tarkan",
+   "y": 1994,
+   "l": "tr",
+   "m": [
+    2,
+    3
+   ]
+  },
+  {
+   "a": "Düm Tek Tek",
+   "s": "Hadise",
+   "y": 2009,
+   "l": "tr",
+   "m": [
+    0,
+    1
+   ]
+  },
+  {
+   "a": "Senden Daha Güzel",
+   "s": "Duman",
+   "y": 2009,
+   "l": "tr",
+   "m": [
+    1,
+    3
+   ]
+  },
+  {
+   "a": "Hazırım",
+   "s": "Candan Erçetin",
+   "y": 1995,
+   "l": "tr",
+   "m": [
+    0,
+    1
+   ]
+  },
+  {
+   "a": "Çakkıdı",
+   "s": "Kenan Doğulu",
    "y": 2006,
+   "l": "tr",
+   "m": [
+    0,
+    1
+   ]
+  },
+  {
+   "a": "Aşkın Olayım",
+   "s": "Simge",
+   "y": 2018,
+   "l": "tr",
+   "m": [
+    1,
+    3
+   ]
+  },
+  {
+   "a": "Bodrum",
+   "s": "MFÖ",
+   "y": 1984,
    "l": "tr",
    "m": [
     0,
@@ -207,16 +213,6 @@
    "l": "en",
    "m": [
     1,
-    4
-   ]
-  },
-  {
-   "a": "Three Little Birds",
-   "s": "Bob Marley & The Wailers",
-   "y": 1977,
-   "l": "en",
-   "m": [
-    2,
     4
    ]
   },
@@ -252,16 +248,6 @@
    ]
   },
   {
-   "a": "Shake It Off",
-   "s": "Taylor Swift",
-   "y": 2014,
-   "l": "en",
-   "m": [
-    0,
-    1
-   ]
-  },
-  {
    "a": "Unwritten",
    "s": "Natasha Bedingfield",
    "y": 2004,
@@ -272,51 +258,12 @@
    ]
   },
   {
-   "a": "I Wanna Dance with Somebody (Who Loves Me)",
-   "s": "Whitney Houston",
-   "y": 1987,
-   "l": "en",
-   "m": [
-    0,
-    1
-   ]
-  },
-  {
    "a": "Levitating",
    "s": "Dua Lipa",
    "y": 2020,
    "l": "en",
    "m": [
     0,
-    1
-   ]
-  },
-  {
-   "a": "Flowers",
-   "s": "Miley Cyrus",
-   "y": 2023,
-   "l": "en",
-   "m": [
-    0,
-    4
-   ]
-  },
-  {
-   "a": "September",
-   "s": "Earth, Wind & Fire",
-   "y": 1978,
-   "l": "en",
-   "m": [
-    0,
-    1
-   ]
-  },
-  {
-   "a": "Mr. Blue Sky",
-   "s": "Electric Light Orchestra",
-   "y": 1977,
-   "l": "en",
-   "m": [
     1
    ]
   },
@@ -340,42 +287,12 @@
    ]
   },
   {
-   "a": "Bubbly",
-   "s": "Colbie Caillat",
-   "y": 2007,
-   "l": "en",
-   "m": [
-    1,
-    2
-   ]
-  },
-  {
-   "a": "Vienna",
-   "s": "Billy Joel",
-   "y": 1977,
-   "l": "en",
-   "m": [
-    2,
-    3
-   ]
-  },
-  {
    "a": "Holocene",
    "s": "Bon Iver",
    "y": 2011,
    "l": "en",
    "m": [
     2,
-    3
-   ]
-  },
-  {
-   "a": "Golden Hour",
-   "s": "JVKE",
-   "y": 2022,
-   "l": "en",
-   "m": [
-    1,
     3
    ]
   },
@@ -400,9 +317,50 @@
    ]
   },
   {
-   "a": "Rise Up",
-   "s": "Andra Day",
-   "y": 2015,
+   "a": "All I Want for Christmas Is You",
+   "s": "Mariah Carey",
+   "y": 1994,
+   "l": "en",
+   "m": [
+    0,
+    1
+   ]
+  },
+  {
+   "a": "Last Christmas",
+   "s": "Wham!",
+   "y": 1984,
+   "l": "en",
+   "m": [
+    1,
+    3
+   ]
+  },
+  {
+   "a": "Snowman",
+   "s": "Sia",
+   "y": 2017,
+   "l": "en",
+   "m": [
+    2,
+    3
+   ]
+  },
+  {
+   "a": "Happy",
+   "s": "Pharrell Williams",
+   "y": 2013,
+   "l": "en",
+   "m": [
+    0,
+    1,
+    4
+   ]
+  },
+  {
+   "a": "Count on Me",
+   "s": "Bruno Mars",
+   "y": 2010,
    "l": "en",
    "m": [
     3,
@@ -410,9 +368,59 @@
    ]
   },
   {
-   "a": "Somewhere Over the Rainbow",
-   "s": "Israel Kamakawiwoʻole",
-   "y": 1993,
+   "a": "Riptide",
+   "s": "Vance Joy",
+   "y": 2013,
+   "l": "en",
+   "m": [
+    1,
+    2
+   ]
+  },
+  {
+   "a": "Budapest",
+   "s": "George Ezra",
+   "y": 2014,
+   "l": "en",
+   "m": [
+    1,
+    2
+   ]
+  },
+  {
+   "a": "What a Wonderful World",
+   "s": "Louis Armstrong",
+   "y": 1967,
+   "l": "en",
+   "m": [
+    3,
+    4
+   ]
+  },
+  {
+   "a": "Brave",
+   "s": "Sara Bareilles",
+   "y": 2013,
+   "l": "en",
+   "m": [
+    0,
+    4
+   ]
+  },
+  {
+   "a": "Can't Stop the Feeling!",
+   "s": "Justin Timberlake",
+   "y": 2016,
+   "l": "en",
+   "m": [
+    0,
+    1
+   ]
+  },
+  {
+   "a": "Make You Feel My Love",
+   "s": "Adele",
+   "y": 2008,
    "l": "en",
    "m": [
     2,
