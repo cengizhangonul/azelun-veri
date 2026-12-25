@@ -2,6 +2,111 @@
  "not": "Son 12 haftada önerilen filmler (en yeni hafta başta). Haftalık görev bu listedeki filmleri tekrar seçmez.",
  "haftalar": [
   {
+   "hafta": "2026-12-25",
+   "filmler": [
+    {
+     "tr": "G.O.R.A.",
+     "or": "G.O.R.A.",
+     "yil": 2004
+    },
+    {
+     "tr": "Muhteşem Showman",
+     "or": "The Greatest Showman",
+     "yil": 2017
+    },
+    {
+     "tr": "Tatilde Tanıştığımız İnsanlar",
+     "or": "People We Meet on Vacation",
+     "yil": 2026
+    },
+    {
+     "tr": "Elemental: Doğanın Güçleri",
+     "or": "Elemental",
+     "yil": 2023
+    },
+    {
+     "tr": "Harry Potter ve Felsefe Taşı",
+     "or": "Harry Potter and the Philosopher's Stone",
+     "yil": 2001
+    },
+    {
+     "tr": "Fil",
+     "or": "Elephant",
+     "yil": 2020
+    },
+    {
+     "tr": "Nonnas",
+     "or": "Nonnas",
+     "yil": 2025
+    },
+    {
+     "tr": "Elio",
+     "or": "Elio",
+     "yil": 2025
+    },
+    {
+     "tr": "Aile Arasında",
+     "or": "Aile Arasında",
+     "yil": 2017
+    },
+    {
+     "tr": "Evde Tek Başına 2: New York'ta Kayıp",
+     "or": "Home Alone 2: Lost in New York",
+     "yil": 1992
+    },
+    {
+     "tr": "Daha Çılgın Cuma",
+     "or": "Freakier Friday",
+     "yil": 2025
+    },
+    {
+     "tr": "Gizli Sayılar",
+     "or": "Hidden Figures",
+     "yil": 2016
+    },
+    {
+     "tr": "Champagne Problems",
+     "or": "Champagne Problems",
+     "yil": 2025
+    },
+    {
+     "tr": "Summer of Soul (...Or, When the Revolution Could Not Be Televised)",
+     "or": "Summer of Soul (...Or, When the Revolution Could Not Be Televised)",
+     "yil": 2021
+    },
+    {
+     "tr": "Flow",
+     "or": "Flow",
+     "yil": 2024
+    },
+    {
+     "tr": "Rüyalar Diyarında",
+     "or": "In Your Dreams",
+     "yil": 2025
+    },
+    {
+     "tr": "Lilo & Stiç",
+     "or": "Lilo & Stitch",
+     "yil": 2025
+    },
+    {
+     "tr": "The Fabelmans",
+     "or": "The Fabelmans",
+     "yil": 2022
+    },
+    {
+     "tr": "Wallace ve Gromit: Kinci Kuş",
+     "or": "Wallace & Gromit: Vengeance Most Fowl",
+     "yil": 2024
+    },
+    {
+     "tr": "Müzede Bir Gece",
+     "or": "Night at the Museum",
+     "yil": 2006
+    }
+   ]
+  },
+  {
    "hafta": "2026-12-18",
    "filmler": [
     {
