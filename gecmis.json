@@ -2,6 +2,111 @@
  "not": "Son 12 haftada önerilen filmler (en yeni hafta başta). Haftalık görev bu listedeki filmleri tekrar seçmez.",
  "haftalar": [
   {
+   "hafta": "2027-01-01",
+   "filmler": [
+    {
+     "tr": "Zootropolis 2",
+     "or": "Zootopia 2",
+     "yil": 2025
+    },
+    {
+     "tr": "Ocean's 8",
+     "or": "Ocean's 8",
+     "yil": 2018
+    },
+    {
+     "tr": "Bridget Jones'un Günlüğü",
+     "or": "Bridget Jones's Diary",
+     "yil": 2001
+    },
+    {
+     "tr": "Senden Nefret Etmemin 10 Sebebi",
+     "or": "10 Things I Hate About You",
+     "yil": 1999
+    },
+    {
+     "tr": "Karlar Ülkesi",
+     "or": "Frozen",
+     "yil": 2013
+    },
+    {
+     "tr": "Hayalet Filler",
+     "or": "Ghost Elephants",
+     "yil": 2026
+    },
+    {
+     "tr": "Neşeli Hayat",
+     "or": "Neşeli Hayat",
+     "yil": 2009
+    },
+    {
+     "tr": "CODA",
+     "or": "CODA",
+     "yil": 2021
+    },
+    {
+     "tr": "Ayı Paddington 2",
+     "or": "Paddington 2",
+     "yil": 2017
+    },
+    {
+     "tr": "Babamın Penguenleri",
+     "or": "Mr. Popper's Penguins",
+     "yil": 2011
+    },
+    {
+     "tr": "Oyuncak Hikâyesi 5",
+     "or": "Toy Story 5",
+     "yil": 2026
+    },
+    {
+     "tr": "Free Solo",
+     "or": "Free Solo",
+     "yil": 2018
+    },
+    {
+     "tr": "Rye Lane",
+     "or": "Rye Lane",
+     "yil": 2023
+    },
+    {
+     "tr": "Charlie'nin Çikolata Fabrikası",
+     "or": "Charlie and the Chocolate Factory",
+     "yil": 2005
+    },
+    {
+     "tr": "Ratatuy",
+     "or": "Ratatouille",
+     "yil": 2007
+    },
+    {
+     "tr": "Jane",
+     "or": "Jane",
+     "yil": 2017
+    },
+    {
+     "tr": "Sararmış Yapraklar",
+     "or": "Kuolleet lehdet",
+     "yil": 2023
+    },
+    {
+     "tr": "Soul",
+     "or": "Soul",
+     "yil": 2020
+    },
+    {
+     "tr": "Yırtık Rahibe 2: Eski Alışkanlıklar Kolay Unutulmaz",
+     "or": "Sister Act 2: Back in the Habit",
+     "yil": 1993
+    },
+    {
+     "tr": "Acemi Prenses 2: Nişan",
+     "or": "The Princess Diaries 2: Royal Engagement",
+     "yil": 2004
+    }
+   ]
+  },
+  {
    "hafta": "2026-12-25",
    "filmler": [
     {
